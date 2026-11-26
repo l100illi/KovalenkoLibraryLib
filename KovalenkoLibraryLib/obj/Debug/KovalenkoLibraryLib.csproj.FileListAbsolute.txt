@@ -1,0 +1,6 @@
+C:\Users\User\source\repos\KovalenkoLibraryLib\bin\Debug\KovalenkoLibraryLib.dll
+C:\Users\User\source\repos\KovalenkoLibraryLib\bin\Debug\KovalenkoLibraryLib.pdb
+C:\Users\User\source\repos\KovalenkoLibraryLib\obj\Debug\KovalenkoLibraryLib.csproj.AssemblyReference.cache
+C:\Users\User\source\repos\KovalenkoLibraryLib\obj\Debug\KovalenkoLibraryLib.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\KovalenkoLibraryLib\obj\Debug\KovalenkoLibraryLib.dll
+C:\Users\User\source\repos\KovalenkoLibraryLib\obj\Debug\KovalenkoLibraryLib.pdb
